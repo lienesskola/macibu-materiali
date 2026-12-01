@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7-varddarinasana",
+    "grade": 7,
+    "subject": "Latviešu valoda",
+    "topic": "Vārda sastāvs un vārddarināšana",
+    "type": "Interaktīvs mācību modulis",
+    "title": "Vārda sastāvs un vārddarināšana",
+    "description": "Apgūsti vārda sastāvdaļas, atšķir radniecīgus vārdus no vārda formām, darini jaunus vārdus un analizē salikteņus. Uzdevumi pieaugošā grūtības pakāpē ar atgādnēm un pašvērtējumu.",
+    "tag": "6 sadaļas · 32 interaktīvi uzdevumi",
+    "keywords": "sakne priedēklis piedēklis galotne celms izskaņa salikteņi radniecīgi vārdi",
+    "url": "./7-klase/varddarinasana/",
+    "button": "Atvērt materiālu"
+  },
+  {
+    "id": "9-prezentacijas",
+    "grade": 9,
+    "subject": "Literatūra",
+    "topic": "Mīti un folklora",
+    "type": "Prezentācijas",
+    "title": "Mācību prezentācijas",
+    "description": "Stundās izmantotās prezentācijas mācību vielas atkārtošanai un pārbaudes darbu sagatavošanai.",
+    "tag": "2 prezentācijas",
+    "keywords": "mīti mitoloģija pasaules radīšana folklora",
+    "url": "./prezentacijas/",
+    "button": "Atvērt prezentācijas"
+  },
+  {
+    "id": "9-eksamens",
+    "grade": 9,
+    "subject": "Latviešu valoda",
+    "topic": "Gatavošanās eksāmenam",
+    "type": "Eksāmens",
+    "title": "Gatavošanās 9. klases eksāmenam",
+    "description": "Gatavojies 9. klases latviešu valodas eksāmenam! Četri interaktīvi moduļi: teksta izpratne, leksikoloģija, morfoloģija un vārddarināšana, sintakse. Mācies pakāpeniski un pārbaudi savas zināšanas!",
+    "tag": "4 interaktīvi moduļi",
+    "keywords": "eksāmens teksta izpratne leksikoloģija morfoloģija vārddarināšana sintakse sagatavošanās",
+    "url": "./9-klase/eksamens/",
+    "button": "Atvērt materiālus"
+  },
+  {
+    "id": "9-sazina",
+    "grade": 9,
+    "subject": "Latviešu valoda",
+    "topic": "Saziņa",
+    "type": "Interaktīvs mācību modulis",
+    "title": "Mana iespēja pasaulē",
+    "description": "Saziņa, brīvprātīgā darba iespēju izpēte, projekta izvēle, CV un motivācijas vēstule. Uzdevumi atveras secīgi.",
+    "tag": "Interaktīvs mācību modulis",
+    "keywords": "saziņa brīvprātīgais darbs motivācijas vēstule cv mana iespēja pasaulē",
+    "url": "./9-klase/sazina/",
+    "button": "Atvērt materiālu"
+  },
+  {
+    "id": "8-sintakse",
+    "grade": 8,
+    "subject": "Latviešu valoda",
+    "topic": "Sintakse",
+    "type": "Interaktīvs mācību modulis",
+    "title": "Sintakse — teikuma locekļi",
+    "description": "Teikuma gramatiskais centrs, teikuma priekšmeta un izteicēja izteikšanas veidi, ietvertais teikuma priekšmets, galvenais loceklis un palīglocekļi. Papildu uzdevumi augstākai grūtības pakāpei.",
+    "tag": "6 sadaļas · Interaktīvi uzdevumi",
+    "keywords": "sintakse teikuma gramatiskais centrs teikuma priekšmets izteicējs ietvertais teikuma priekšmets galvenais loceklis teikuma palīglocekļi sintakses izaicinājums",
+    "url": "./8-klase/sintakse/",
+    "button": "Atvērt materiālu"
+  }
+]
