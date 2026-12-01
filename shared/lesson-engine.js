@@ -92,13 +92,26 @@ Atvērto uzdevumu izvērtē skolotājs.`;
     const codeInput = add(label, 'input');
     codeInput.type = 'password';
     codeInput.autocomplete = 'off';
+const accessLabel = add(p, 'label', '',
+  'Slepenais piekļuves kods'
+);
 
+const accessInput = add(accessLabel, 'input');
+accessInput.type = 'password';
+accessInput.autocomplete = 'off';
     const status = add(p, 'p', 'muted');
     status.setAttribute('role', 'status');
 
     btn(p, 'Nosūtīt testa rezultātu', () => {
       const reflection = ta.value.trim();
       const code = codeInput.value.trim();
+      const accessCode = accessInput.value.trim();
+
+if (!/^[a-f0-9]{32}$/.test(accessCode)) {
+  status.textContent =
+    'Ievadi derīgu slepeno piekļuves kodu.';
+  return;
+}
       const completed = Q.filter(q => st.done[q.id]).length;
 
       if (completed !== Q.length) {
@@ -127,6 +140,7 @@ Atvērto uzdevumu izvērtē skolotājs.`;
 
       const data = {
         code: code,
+        accessCode: accessCode,
         materialId: D.id,
         completed: completed,
         total: Q.length,
@@ -148,7 +162,7 @@ Atvērto uzdevumu izvērtē skolotājs.`;
       form.remove();
 
       codeInput.value = '';
-
+accessInput.value = '';
       status.textContent =
         'Pārbaudi rezultāta apstiprinājumu jaunajā cilnē.';
     });
