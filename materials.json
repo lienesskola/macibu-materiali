@@ -1,4 +1,17 @@
-[
+[  {
+    "id": "7-gadskartas",
+    "grade": 7,
+    "subject": "Literatūra",
+    "topic": "Gadskārtas un folklora",
+    "type": "Interaktīvs mācību modulis",
+    "title": "Gadskārtu ieražas un folklora",
+    "description": "Iepazīsti latviešu gadskārtu svētkus, ieražas, ticējumus, tautasdziesmas un mīklas. Pēti folkloras tekstus, skaidro tradīciju nozīmi un veic radošo uzdevumu.",
+    "tag": "8 sadaļas · 34 uzdevumi · Radošais darbs",
+    "keywords": "folklora saulgrieži ekvinokcija gadskārtas Ziemassvētki Meteņi Lieldienas Ūsiņi Jāņi Māras Miķeļi Mārtiņi veļu laiks tautasdziesmas ticējumi mīklas",
+    "url": "./7-klase/gadskartas/",
+    "button": "Atvērt materiālu"
+  },
+
   {
     "id": "7-varddarinasana",
     "grade": 7,
