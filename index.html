@@ -7,57 +7,61 @@
 <meta name="description" content="Interaktīvi mācību materiāli latviešu valodā un literatūrā.">
 <title>Lienes digitālā mācību bibliotēka</title>
 <style>
-:root{color-scheme:light;--bg:#f7f8fb;--paper:#fff;--ink:#182235;--muted:#5e6a7e;--line:#dee4ed;--accent:#244d86;--accentlight:#edf3fa}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}.wrap{width:min(950px,calc(100% - 36px));margin:auto}header{background:var(--paper);border-bottom:1px solid var(--line)}header .wrap{padding:42px 0 36px}h1{font-size:clamp(1.8rem,4.5vw,2.65rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}header p{max-width:650px;color:var(--muted);margin:0;font-size:1.04rem}main{padding:34px 0 70px}.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:28px}.field{flex:1 1 270px}.field label{display:block;font-size:.85rem;font-weight:650;margin-bottom:6px}.field input,.field select{font:inherit;width:100%;padding:11px 13px;min-height:46px;background:#fff;border:1px solid #c9d4e1;border-radius:9px;color:var(--ink)}.field input:focus,.field select:focus{outline:2px solid #7aa5d4;outline-offset:1px}.section{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin:24px 0 13px}.section h2{font-size:1.18rem;margin:0}.count{font-size:.87rem;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:23px;display:flex;flex-direction:column;gap:12px;min-height:255px}.meta{font-size:.8rem;letter-spacing:.03em;text-transform:uppercase;color:var(--accent);font-weight:750}.card h3{margin:0;font-size:1.25rem;line-height:1.3}.card p{color:var(--muted);margin:0;flex:1}.tag{display:inline-block;border:1px solid var(--line);border-radius:100px;padding:3px 9px;color:var(--muted);font-size:.79rem;align-self:flex-start}.card a{display:inline-flex;gap:8px;align-items:center;justify-content:center;border-radius:9px;padding:11px 14px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;align-self:flex-start}.card a:hover,.card a:focus-visible{background:#173d6d}.empty{padding:28px;border:1px dashed #b8c3d1;border-radius:12px;color:var(--muted);background:white}.note{margin-top:30px;padding:16px 18px;border-left:3px solid #89a8cb;background:#edf3fa;color:#354a66;font-size:.92rem;border-radius:0 8px 8px 0}footer{border-top:1px solid var(--line);padding:21px 0 36px;color:var(--muted);font-size:.85rem}@media(max-width:520px){header .wrap{padding:30px 0}.wrap{width:min(950px,calc(100% - 28px))}main{padding-top:24px}.card{min-height:0}}
-.brand{display:flex;align-items:center;gap:22px}.brand img{width:165px;height:auto;object-fit:contain;flex-shrink:0}.brand-copy{min-width:0}@media(max-width:520px){.brand{gap:10px}.brand img{width:95px}.brand h1{font-size:1.55rem}}
+:root{color-scheme:light;--bg:#f7f8fb;--paper:#fff;--ink:#182235;--muted:#5e6a7e;--line:#dee4ed;--accent:#244d86;--accentlight:#edf3fa}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}button,input{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #7aa5d4;outline-offset:3px}.wrap{width:min(950px,calc(100% - 36px));margin:auto}header{background:var(--paper);border-bottom:1px solid var(--line)}header .wrap{padding:42px 0 36px}.brand{display:flex;align-items:center;gap:22px}.brand img{width:165px;height:auto;object-fit:contain;flex-shrink:0}.brand-copy{min-width:0}h1{font-size:clamp(1.8rem,4.5vw,2.65rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}header p{max-width:650px;color:var(--muted);margin:0;font-size:1.04rem}main{padding:32px 0 65px}h2{font-size:1.18rem;margin:0 0 12px}.search label{display:block;font-weight:650;font-size:.9rem;margin-bottom:6px}.search input{width:100%;padding:13px 15px;border:1px solid #c9d4e1;background:var(--paper);color:var(--ink);border-radius:10px;min-height:48px}.nav-section{margin-top:27px}.section-hint{margin:-7px 0 12px;color:var(--muted);font-size:.9rem}.grade-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.grade-button{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:17px 9px;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:107px;text-align:center}.grade-button strong{font-size:1.65rem;color:var(--accent);line-height:1.2}.grade-button .all{font-size:1.1rem}.grade-button small{color:var(--muted);font-size:.79rem}.grade-button[aria-pressed="true"],.subject-button[aria-pressed="true"]{background:var(--accentlight);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.grade-button:hover,.subject-button:hover:not(:disabled){border-color:var(--accent)}.subjects{display:flex;gap:9px;flex-wrap:wrap}.subject-button{border:1px solid var(--line);border-radius:9px;color:var(--ink);background:var(--paper);padding:10px 14px;min-height:44px;font-weight:600;display:inline-flex;align-items:center;gap:8px}.subject-button:disabled{cursor:default;color:var(--muted);background:transparent;border-style:dashed;font-weight:400}.subject-button small{font-size:.76rem}.quick{margin-top:16px;display:flex;align-items:center;flex-wrap:wrap;gap:10px}.quick a{color:var(--accent);font-weight:650;text-underline-offset:3px}.section{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:30px 0 12px;border-top:1px solid var(--line);padding-top:23px}.section h2{margin:0}.count{font-size:.87rem;color:var(--muted)}.reset{border:0;background:none;color:var(--accent);padding:5px 0;text-decoration:underline;text-underline-offset:3px;font-size:.9rem}.results-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:23px;display:flex;flex-direction:column;gap:12px;min-height:255px}.meta{font-size:.8rem;letter-spacing:.03em;text-transform:uppercase;color:var(--accent);font-weight:750}.card h3{margin:0;font-size:1.25rem;line-height:1.3}.card p{color:var(--muted);margin:0;flex:1}.tag{display:inline-block;border:1px solid var(--line);border-radius:100px;padding:3px 9px;color:var(--muted);font-size:.79rem;align-self:flex-start}.card a{display:inline-flex;gap:8px;align-items:center;justify-content:center;border-radius:9px;padding:11px 14px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;align-self:flex-start}.card a:hover,.card a:focus-visible{background:#173d6d}.empty{padding:28px;border:1px dashed #b8c3d1;border-radius:12px;color:var(--muted);background:white}.note{margin-top:30px;padding:16px 18px;border-left:3px solid #89a8cb;background:#edf3fa;color:#354a66;font-size:.92rem;border-radius:0 8px 8px 0}footer{border-top:1px solid var(--line);padding:21px 0 36px;color:var(--muted);font-size:.85rem}
+@media(max-width:600px){.grade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grade-button{min-height:90px}.brand{gap:10px}.brand img{width:95px}.brand h1{font-size:1.55rem}header .wrap{padding:30px 0}.wrap{width:min(950px,calc(100% - 28px))}main{padding-top:24px}.card{min-height:0}.subject-button{padding:9px 11px}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><div class="brand"><img src="./logo.png" alt="Atvērta grāmata ar augošu zariņu un gaismas simbolu"><div class="brand-copy"><h1>Lienes digitālā mācību bibliotēka</h1><p>Interaktīvi uzdevumi latviešu valodā un literatūrā. Mācies soli pa solim, saņem atgriezenisko saiti un pārbaudi savu izpratni.</p></div></div></div></header>
 <main class="wrap">
-<div class="tools"><div class="field"><label for="search">Meklēt materiālu</label><input id="search" type="search" placeholder="Piemēram, saziņa, CV, 9. klase" autocomplete="off"></div><div class="field"><label for="grade">Klase</label><select id="grade"><option value="">Visas klases</option><option value="7">7. klase</option><option value="8">8. klase</option><option value="9">9. klase</option></select></div></div>
-<div class="section"><h2>Pieejamie materiāli</h2><span class="count" id="count" aria-live="polite">5 materiāli</span></div>
-<div class="cards" id="cards">
-  <article class="card" data-grade="7" data-search="7 klase latviešu valoda vārda sastāvs vārddarināšana sakne priedēklis piedēklis galotne celms izskaņa salikteņi radniecīgi vārdi">
-  <div class="meta">Latviešu valoda · 7. klase</div>
-  <h3>Vārda sastāvs un vārddarināšana</h3>
-  <p>Apgūsti vārda sastāvdaļas, atšķir radniecīgus vārdus no vārda formām, darini jaunus vārdus un analizē salikteņus. Uzdevumi pieaugošā grūtības pakāpē ar atgādnēm un pašvērtējumu.</p>
-  <span class="tag">6 sadaļas · 32 interaktīvi uzdevumi</span>
-  <a href="./7-klase/varddarinasana/">Atvērt materiālu <span aria-hidden="true">→</span></a>
+<div class="search"><label for="search">Meklēt materiālu</label><input id="search" type="search" placeholder="Piemēram, vārddarināšana, sintakse, 9. klase" autocomplete="off"></div>
+<section class="nav-section" aria-labelledby="grade-heading"><h2 id="grade-heading">Izvēlies savu klasi</h2><div class="grade-grid" id="grades" role="group" aria-label="Klases filtrs">
+<button type="button" class="grade-button" data-grade="" aria-pressed="true"><strong class="all">Visas klases</strong><small data-grade-count="">5 materiāli</small></button>
+<button type="button" class="grade-button" data-grade="7" aria-pressed="false"><strong>7. klase</strong><small data-grade-count="7">1 materiāls</small></button>
+<button type="button" class="grade-button" data-grade="8" aria-pressed="false"><strong>8. klase</strong><small data-grade-count="8">1 materiāls</small></button>
+<button type="button" class="grade-button" data-grade="9" aria-pressed="false"><strong>9. klase</strong><small data-grade-count="9">3 materiāli</small></button>
+</div></section>
+<section class="nav-section" aria-labelledby="subject-heading"><h2 id="subject-heading">Mācību priekšmeti</h2><p class="section-hint">Vari apvienot klases un priekšmeta izvēli.</p><div class="subjects" id="subjects" role="group" aria-label="Priekšmeta filtrs">
+<button type="button" class="subject-button" data-subject="" aria-pressed="true">Visi priekšmeti</button>
+<button type="button" class="subject-button" data-subject="lv" aria-pressed="false">Latviešu valoda</button>
+<button type="button" class="subject-button" data-subject="lit" aria-pressed="false">Literatūra</button>
+<button type="button" class="subject-button" disabled>Vācu valoda <small>· vēl nav materiālu</small></button>
+</div><div class="quick"><a href="./9-klase/eksamens/">Gatavošanās 9. klases eksāmenam →</a></div></section>
+<div class="section"><h2 id="results-title">Pieejamie materiāli</h2><div class="results-meta"><span class="count" id="count" aria-live="polite">5 materiāli</span><button type="button" class="reset" id="reset" hidden>Notīrīt filtrus</button></div></div>
+<div class="cards" id="cards" aria-labelledby="results-title">
+<article class="card" data-grade="7" data-subject="lv" data-search="7 klase latviešu valoda vārda sastāvs vārddarināšana sakne priedēklis piedēklis galotne celms izskaņa salikteņi radniecīgi vārdi">
+<div class="meta">Latviešu valoda · 7. klase</div><h3>Vārda sastāvs un vārddarināšana</h3><p>Apgūsti vārda sastāvdaļas, atšķir radniecīgus vārdus no vārda formām, darini jaunus vārdus un analizē salikteņus. Uzdevumi pieaugošā grūtības pakāpē ar atgādnēm un pašvērtējumu.</p><span class="tag">6 sadaļas · 32 interaktīvi uzdevumi</span><a href="./7-klase/varddarinasana/">Atvērt materiālu <span aria-hidden="true">→</span></a>
 </article>
-  <article class="card" data-grade="9" data-search="9 klase literatūra mācību prezentācijas mīti mitoloģija pasaules radīšana">
-  <div class="meta">Literatūra · 9. klase</div>
-  <h3>Mācību prezentācijas</h3>
-  <p>Stundās izmantotās prezentācijas mācību vielas atkārtošanai un pārbaudes darbu sagatavošanai.</p>
-  <span class="tag">2 prezentācijas</span>
-  <a href="./prezentacijas/">Atvērt prezentācijas →</a>
+<article class="card" data-grade="9" data-subject="lit" data-search="9 klase literatūra mācību prezentācijas mīti mitoloģija pasaules radīšana folklora">
+<div class="meta">Literatūra · 9. klase</div><h3>Mācību prezentācijas</h3><p>Stundās izmantotās prezentācijas mācību vielas atkārtošanai un pārbaudes darbu sagatavošanai.</p><span class="tag">2 prezentācijas</span><a href="./prezentacijas/">Atvērt prezentācijas <span aria-hidden="true">→</span></a>
 </article>
-  <article class="card" data-grade="9" data-search="9 klase eksāmens latviešu valoda teksta izpratne leksikoloģija sagatavošanās">
-  <div class="meta">Latviešu valoda · 9. klase</div>
-  <h3>Gatavošanās 9. klases eksāmenam</h3>
-  <p>Gatavojies 9. klases latviešu valodas eksāmenam! Četri interaktīvi moduļi: teksta izpratne, leksikoloģija, morfoloģija un vārddarināšana, sintakse. Mācies pakāpeniski un pārbaudi savas zināšanas!</p>
-  <span class="tag">4 interaktīvi moduļi</span>
-  <a href="./9-klase/eksamens/">Atvērt materiālus →</a>
+<article class="card" data-grade="9" data-subject="lv" data-search="9 klase eksāmens latviešu valoda teksta izpratne leksikoloģija morfoloģija vārddarināšana sintakse sagatavošanās">
+<div class="meta">Latviešu valoda · 9. klase</div><h3>Gatavošanās 9. klases eksāmenam</h3><p>Gatavojies 9. klases latviešu valodas eksāmenam! Četri interaktīvi moduļi: teksta izpratne, leksikoloģija, morfoloģija un vārddarināšana, sintakse. Mācies pakāpeniski un pārbaudi savas zināšanas!</p><span class="tag">4 interaktīvi moduļi</span><a href="./9-klase/eksamens/">Atvērt materiālus <span aria-hidden="true">→</span></a>
 </article>
-<article class="card" data-grade="9" data-search="9 klase latviešu valoda saziņa brīvprātīgais darbs motivācijas vēstule cv mana iespēja pasaulē">
-<div class="meta">Latviešu valoda · 9. klase</div>
-<h3>Mana iespēja pasaulē</h3>
-<p>Saziņa, brīvprātīgā darba iespēju izpēte, projekta izvēle, CV un motivācijas vēstule. Uzdevumi atveras secīgi.</p>
-<span class="tag">Interaktīvs mācību modulis</span>
-<a href="./9-klase/sazina/">Atvērt materiālu <span aria-hidden="true">→</span></a>
+<article class="card" data-grade="9" data-subject="lv" data-search="9 klase latviešu valoda saziņa brīvprātīgais darbs motivācijas vēstule cv mana iespēja pasaulē">
+<div class="meta">Latviešu valoda · 9. klase</div><h3>Mana iespēja pasaulē</h3><p>Saziņa, brīvprātīgā darba iespēju izpēte, projekta izvēle, CV un motivācijas vēstule. Uzdevumi atveras secīgi.</p><span class="tag">Interaktīvs mācību modulis</span><a href="./9-klase/sazina/">Atvērt materiālu <span aria-hidden="true">→</span></a>
 </article>
-<article class="card" data-grade="8" data-search="8 klase latviešu valoda sintakse teikuma gramatiskais centrs teikuma priekšmets izteicējs ietvertais teikuma priekšmets galvenais loceklis teikuma palīglocekļi sintakses izaicinājums">
-<div class="meta">Latviešu valoda · 8. klase</div>
-<h3>Sintakse — teikuma locekļi</h3>
-<p>Teikuma gramatiskais centrs, teikuma priekšmeta un izteicēja izteikšanas veidi, ietvertais teikuma priekšmets, galvenais loceklis un palīglocekļi. Papildu uzdevumi augstākai grūtības pakāpei.</p>
-<span class="tag">6 sadaļas · Interaktīvi uzdevumi</span>
-<a href="./8-klase/sintakse/">Atvērt materiālu <span aria-hidden="true">→</span></a>
+<article class="card" data-grade="8" data-subject="lv" data-search="8 klase latviešu valoda sintakse teikuma gramatiskais centrs teikuma priekšmets izteicējs ietvertais teikuma priekšmets galvenais loceklis teikuma palīglocekļi sintakses izaicinājums">
+<div class="meta">Latviešu valoda · 8. klase</div><h3>Sintakse — teikuma locekļi</h3><p>Teikuma gramatiskais centrs, teikuma priekšmeta un izteicēja izteikšanas veidi, ietvertais teikuma priekšmets, galvenais loceklis un palīglocekļi. Papildu uzdevumi augstākai grūtības pakāpei.</p><span class="tag">6 sadaļas · Interaktīvi uzdevumi</span><a href="./8-klase/sintakse/">Atvērt materiālu <span aria-hidden="true">→</span></a>
 </article>
 </div>
-<p class="empty" id="empty" hidden>Šobrīd šādiem meklēšanas nosacījumiem nav materiālu. Pamēģini citu atslēgvārdu vai izvēlies visas klases.</p>
+<p class="empty" id="empty" hidden>Šādiem meklēšanas nosacījumiem nav materiālu. Pamēģini citu atslēgvārdu vai maini filtrus.</p>
+<noscript><p class="note">Lai izmantotu meklēšanu un filtrus, pārlūkā jāiespējo JavaScript. Visas materiālu saites pieejamas arī bez tā.</p></noscript>
 <div class="note">Bibliotēka tiek papildināta. Lai turpinātu uzdevumus no vietas, kur paliki, izmanto to pašu ierīci un pārlūkprogrammu, ja konkrētais materiāls saglabā progresu lokāli.</div>
 </main>
 <footer><div class="wrap">Lienes digitālā mācību bibliotēka · Latviešu valoda un literatūra</div></footer>
 <script>
-(function(){'use strict';const q=document.getElementById('search'),grade=document.getElementById('grade'),cards=[...document.querySelectorAll('.card')],count=document.getElementById('count'),empty=document.getElementById('empty');function filter(){const term=q.value.toLocaleLowerCase('lv').trim(),g=grade.value;let n=0;for(const c of cards){const visible=(!g||c.dataset.grade===g)&&(!term||c.dataset.search.includes(term));c.hidden=!visible;if(visible)n++}count.textContent=n+' '+(n===1?'materiāls':'materiāli');empty.hidden=n!==0;}q.addEventListener('input',filter);grade.addEventListener('change',filter);filter()})();
+(function(){'use strict';
+const q=document.getElementById('search'),cards=[...document.querySelectorAll('#cards .card')],count=document.getElementById('count'),empty=document.getElementById('empty'),reset=document.getElementById('reset'),gradeButtons=[...document.querySelectorAll('#grades button[data-grade]')],subjectButtons=[...document.querySelectorAll('#subjects button[data-subject]')];
+let grade='',subject='';
+const normalize=s=>s.toLocaleLowerCase('lv').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const total=n=>n+' '+(n===1?'materiāls':'materiāli');
+const haystacks=cards.map(c=>normalize(c.dataset.search+' '+c.querySelector('h3').textContent+' '+c.querySelector('p').textContent));
+function filter(){const term=normalize(q.value),words=term?term.split(/\s+/):[];let n=0;cards.forEach((c,i)=>{const visible=(!grade||c.dataset.grade===grade)&&(!subject||c.dataset.subject===subject)&&words.every(w=>haystacks[i].includes(w));c.hidden=!visible;if(visible)n++});count.textContent=total(n);empty.hidden=n!==0;reset.hidden=!(grade||subject||q.value);gradeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.grade===grade)));subjectButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.subject===subject)));}
+document.querySelectorAll('[data-grade-count]').forEach(el=>{const g=el.dataset.gradeCount;el.textContent=total(cards.filter(c=>!g||c.dataset.grade===g).length)});
+gradeButtons.forEach(b=>b.addEventListener('click',()=>{grade=b.dataset.grade;filter()}));subjectButtons.forEach(b=>b.addEventListener('click',()=>{subject=b.dataset.subject;filter()}));q.addEventListener('input',filter);reset.addEventListener('click',()=>{grade='';subject='';q.value='';filter();q.focus()});filter();
+})();
 </script>
-</body></html>
+</body>
+</html>
