@@ -11,11 +11,14 @@
 *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}button,input{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #7aa5d4;outline-offset:3px}.wrap{width:min(950px,calc(100% - 36px));margin:auto}header{background:var(--paper);border-bottom:1px solid var(--line)}header .wrap{padding:42px 0 36px}.brand{display:flex;align-items:center;gap:22px}.brand img{width:165px;height:auto;object-fit:contain;flex-shrink:0}.brand-copy{min-width:0}h1{font-size:clamp(1.8rem,4.5vw,2.65rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}header p{max-width:650px;color:var(--muted);margin:0;font-size:1.04rem}main{padding:32px 0 65px}h2{font-size:1.18rem;margin:0 0 12px}.search label{display:block;font-weight:650;font-size:.9rem;margin-bottom:6px}.search input{width:100%;padding:13px 15px;border:1px solid #c9d4e1;background:var(--paper);color:var(--ink);border-radius:10px;min-height:48px}.nav-section{margin-top:27px}.section-hint{margin:-7px 0 12px;color:var(--muted);font-size:.9rem}.grade-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.grade-button{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:17px 9px;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:107px;text-align:center}.grade-button strong{font-size:1.65rem;color:var(--accent);line-height:1.2}.grade-button .all{font-size:1.1rem}.grade-button small{color:var(--muted);font-size:.79rem}.grade-button[aria-pressed="true"],.subject-button[aria-pressed="true"]{background:var(--accentlight);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.grade-button:hover,.subject-button:hover:not(:disabled){border-color:var(--accent)}.subjects{display:flex;gap:9px;flex-wrap:wrap}.subject-button{border:1px solid var(--line);border-radius:9px;color:var(--ink);background:var(--paper);padding:10px 14px;min-height:44px;font-weight:600;display:inline-flex;align-items:center;gap:8px}.subject-button:disabled{cursor:default;color:var(--muted);background:transparent;border-style:dashed;font-weight:400}.subject-button small{font-size:.76rem}.quick{margin-top:16px;display:flex;align-items:center;flex-wrap:wrap;gap:10px}.quick a{color:var(--accent);font-weight:650;text-underline-offset:3px}.section{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:30px 0 12px;border-top:1px solid var(--line);padding-top:23px}.section h2{margin:0}.count{font-size:.87rem;color:var(--muted)}.reset{border:0;background:none;color:var(--accent);padding:5px 0;text-decoration:underline;text-underline-offset:3px;font-size:.9rem}.results-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:23px;display:flex;flex-direction:column;gap:12px;min-height:255px}.meta{font-size:.8rem;letter-spacing:.03em;text-transform:uppercase;color:var(--accent);font-weight:750}.card h3{margin:0;font-size:1.25rem;line-height:1.3}.card p{color:var(--muted);margin:0;flex:1}.tag{display:inline-block;border:1px solid var(--line);border-radius:100px;padding:3px 9px;color:var(--muted);font-size:.79rem;align-self:flex-start}.card a{display:inline-flex;gap:8px;align-items:center;justify-content:center;border-radius:9px;padding:11px 14px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;align-self:flex-start}.card a:hover,.card a:focus-visible{background:#173d6d}.empty{padding:28px;border:1px dashed #b8c3d1;border-radius:12px;color:var(--muted);background:white}.note{margin-top:30px;padding:16px 18px;border-left:3px solid #89a8cb;background:#edf3fa;color:#354a66;font-size:.92rem;border-radius:0 8px 8px 0}footer{border-top:1px solid var(--line);padding:21px 0 36px;color:var(--muted);font-size:.85rem}
 @media(max-width:600px){.grade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grade-button{min-height:90px}.brand{gap:10px}.brand img{width:95px}.brand h1{font-size:1.55rem}header .wrap{padding:30px 0}.wrap{width:min(950px,calc(100% - 28px))}main{padding-top:24px}.card{min-height:0}.subject-button{padding:9px 11px}}
 .detail-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.detail-field{min-width:0}.detail-field label{display:block;font-weight:650;font-size:.9rem;margin-bottom:6px}.detail-field select{font:inherit;width:100%;min-height:46px;padding:10px 12px;border:1px solid #c9d4e1;background:var(--paper);color:var(--ink);border-radius:9px}.detail-field select:focus-visible{outline:3px solid #7aa5d4;outline-offset:3px}.detail-field select:disabled{color:var(--muted);background:var(--bg)}@media(max-width:600px){.detail-filters{grid-template-columns:1fr}}
+
+.my-progress{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 24px}.my-progress h2{margin:0 0 5px}.my-progress p{margin:4px 0;color:var(--muted);font-size:.9rem}.my-progress details{margin-top:12px}.my-progress summary{cursor:pointer;color:var(--accent);font-weight:650}.progress-action{display:inline-block;margin:9px 0 0;padding:9px 13px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:650}.progress-rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:12px 0}.progress-row{border:1px solid var(--line);border-radius:10px;padding:13px;display:grid;gap:8px}.progress-top,.progress-bottom{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.progress-name{font-weight:650;font-size:.92rem}.progress-percent{color:var(--accent);white-space:nowrap}.progress-track{width:100%;height:9px;accent-color:var(--accent);border:0}.progress-bottom{font-size:.8rem;color:var(--muted)}.progress-bottom a{font-weight:650;color:var(--accent);white-space:nowrap}.progress-storage{font-size:.8rem!important}
 </style>
 </head>
 <body>
 <header><div class="wrap"><div class="brand"><img src="./logo.png" alt="Atvērta grāmata ar augošu zariņu un gaismas simbolu"><div class="brand-copy"><h1>Lienes digitālā mācību bibliotēka</h1><p>Interaktīvi uzdevumi latviešu valodā un literatūrā. Mācies soli pa solim, saņem atgriezenisko saiti un pārbaudi savu izpratni.</p></div></div></div></header>
 <main class="wrap">
+<section id="my-progress" class="my-progress" aria-labelledby="my-progress-title"><h2 id="my-progress-title">Mans mācību progress</h2><p id="progress-summary" aria-live="polite">Notiek progresa pārbaude…</p><div id="progress-continue"></div><details><summary>Skatīt visu materiālu progresu</summary><div id="progress-rows" class="progress-rows"></div><p>Prezentācijām progress netiek aprēķināts. Eksāmena moduļi uzskaitīti atsevišķi.</p></details><p id="progress-storage" class="progress-storage"></p></section>
 <div class="search"><label for="search">Meklēt materiālu</label><input id="search" type="search" placeholder="Piemēram, vārddarināšana, sintakse, 9. klase" autocomplete="off"></div>
 <section class="nav-section" aria-labelledby="grade-heading"><h2 id="grade-heading">Izvēlies savu klasi</h2><div class="grade-grid" id="grades" role="group" aria-label="Klases filtrs">
 <button type="button" class="grade-button" data-grade="" aria-pressed="true"><strong class="all">Visas klases</strong><small data-grade-count="">5 materiāli</small></button>
@@ -74,7 +77,73 @@ function makeGrade(g){const b=element('button','grade-button');b.type='button';b
 function makeSubject(s){const b=element('button','subject-button',s||'Visi priekšmeti');b.type='button';b.dataset.subject=s?subjectKey(s):'';return b;}
 function render(list){const allGrades=[...new Set([7,8,9,...list.map(m=>m.grade)])].sort((a,b)=>a-b).map(String);const allSubjects=[...new Set(['Latviešu valoda','Literatūra',...list.map(m=>m.subject)])];const newCards=list.map(makeCard);const gb=['',...allGrades].map(makeGrade),sb=['',...allSubjects].map(makeSubject);if(!allSubjects.includes('Vācu valoda')){const b=element('button','subject-button','Vācu valoda ');b.type='button';b.disabled=true;b.append(element('small','','· vēl nav materiālu'));sb.push(b);}const exams=list.filter(m=>m.type==='Eksāmens');const links=exams.map(m=>{const a=element('a','',m.title+' →');a.href=safeUrl(m.url);return a;});container.replaceChildren(...newCards);grades.replaceChildren(...gb);subjects.replaceChildren(...sb);quick.replaceChildren(...links);quick.hidden=!links.length;cards=newCards;if(!allGrades.includes(grade))grade='';if(!allSubjects.map(subjectKey).includes(subject))subject='';indexCards();syncDetails();filter();}
 grades.addEventListener('click',e=>{const b=e.target.closest('button[data-grade]');if(b){grade=b.dataset.grade;syncDetails();filter();}});subjects.addEventListener('click',e=>{const b=e.target.closest('button[data-subject]');if(b){subject=b.dataset.subject;syncDetails();filter();}});topicSelect.addEventListener('change',()=>{topic=topicSelect.value;syncDetails();filter()});typeSelect.addEventListener('change',()=>{type=typeSelect.value;filter()});q.addEventListener('input',filter);reset.addEventListener('click',()=>{grade='';subject='';topic='';type='';q.value='';syncDetails();filter();q.focus()});indexCards();syncDetails();filter();
-async function load(){try{const res=await fetch('./materials.json',{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);render(validate(await res.json()));status.hidden=true;}catch(e){status.textContent='Pašlaik neizdevās ielādēt jaunāko materiālu katalogu. Redzami pieci sākotnējie materiāli. Pamēģini pārlādēt lapu.';status.hidden=false;console.warn('Materiālu katalogs:',e);}}
+// Read-only compatibility layer: existing lesson storage remains authoritative.
+const progressDefs=[
+ {id:'7-gadskartas',title:'Gadskārtu ieražas un folklora',grade:7,url:'./7-klase/gadskartas/',key:'lienes-lesson:7-gadskartas:1',kind:'shared',total:34},
+ {id:'7-varddarinasana',title:'Vārda sastāvs un vārddarināšana',grade:7,url:'./7-klase/varddarinasana/',key:'lienesskola-varddarinasana-7-v2',kind:'word',total:32},
+ {id:'8-sintakse',title:'Sintakse — teikuma locekļi',grade:8,url:'./8-klase/sintakse/',key:'sintakse8_v2_progress',kind:'sections',total:6},
+ {id:'9-sazina',title:'Mana iespēja pasaulē',grade:9,url:'./9-klase/sazina/',key:'mana-iespeja-9-v3',kind:'communication',total:4},
+ ...[
+ ['Teksta izpratne','teksta_izpratne','teksta_izpratne'],['Leksikoloģija','leksikologija','leksikologija'],['Morfoloģija un vārddarināšana','morfologija_varddarinasana','morfologija'],['Sintakse','sintakse','sintakse']
+ ].map(([title,file,key])=>({id:'9-eksamens',title:'Eksāmens · '+title,grade:9,url:'./9-klase/eksamens/'+file+'_9kl.html',key:'lat09_'+key+'_v1',kind:'exam',total:24}))
+];
+let progressCatalogue=null;
+const progressPanel=document.getElementById('my-progress');
+const progressRows=document.getElementById('progress-rows');
+const progressSummary=document.getElementById('progress-summary');
+const progressContinue=document.getElementById('progress-continue');
+const progressNote=document.getElementById('progress-storage');
+const truthCount=x=>x&&typeof x==='object'?Object.values(x).filter(Boolean).length:0;
+const anyText=x=>typeof x==='string'&&x.trim().length>0;
+function progressValue(d){
+ let raw;try{raw=localStorage.getItem(d.key)}catch(e){return {unavailable:true}};
+ let s;try{s=JSON.parse(raw||'null')}catch(e){return {invalid:true}};
+ if(!s)return {n:0,started:false,finished:false};
+ let n=0,started=false,finished=false;
+ if(d.kind==='shared'||d.kind==='word'){
+  if(!s.done||typeof s.done!=='object'||Array.isArray(s.done))return {invalid:true};
+  n=truthCount(s.done);started=n>0||truthCount(d.kind==='shared'?s.tries:s.attempts)>0||anyText(s.reflection);
+  finished=d.kind==='shared'?s.finished===true&&n===d.total:n===d.total;
+ }else if(d.kind==='sections'||d.kind==='communication'){
+  const a=d.kind==='sections'?s.done:s.completed;if(!Array.isArray(a))return {invalid:true};
+  n=a.slice(0,d.total).filter(x=>x===true).length;
+  started=n>0||(d.kind==='sections'?(truthCount(s.correct)>0||truthCount(s.attempts)>0||anyText(s.reflection)):
+    [s.project,s.research,s.researchSrc,s.researchAge,s.reason,...Object.values(s.cv||{}),...Object.values(s.letter||{})].some(anyText));finished=n===d.total;
+ }else if(d.kind==='exam'){
+  if(!s.records||typeof s.records!=='object'||Array.isArray(s.records))return {invalid:true};
+  const r=Object.values(s.records).filter(x=>x&&typeof x==='object');n=r.filter(x=>x.done===true).length;
+  started=n>0||r.some(x=>x.attempts>0||anyText(x.value)||x.revealed===true);finished=n===d.total;
+ }
+ n=Math.max(0,Math.min(d.total,n));return {n,started,finished};
+}
+function activeProgressDefs(){
+ if(!progressCatalogue)return progressDefs;
+ const ids=new Set(progressCatalogue.map(m=>m.id));const known=progressDefs.filter(d=>ids.has(d.id));
+ // Future lessons built on the shared engine may declare progress: {version:1,total:NN} in materials.json.
+ for(const m of progressCatalogue){const p=m.progress;if(known.some(d=>d.id===m.id)||!p||!Number.isInteger(p.version)||p.version<1||!Number.isInteger(p.total)||p.total<1||!/^[-\w]+$/.test(m.id))continue;
+  known.push({id:m.id,title:m.title,grade:m.grade,url:m.url,key:'lienes-lesson:'+m.id+':'+p.version,kind:'shared',total:p.total});}
+ return known;
+}
+function refreshProgress(){
+ const items=activeProgressDefs().map(d=>({d,p:progressValue(d)}));
+ const complete=items.filter(({p})=>p.finished).length,active=items.filter(({p})=>p.started&&!p.finished);
+ const unreadable=items.some(({p})=>p.unavailable||p.invalid);
+ progressSummary.textContent=unreadable?'Daļa progresa datu nav nolasāma.':`Iesākti: ${active.length} · Pabeigti: ${complete} · Izsekojami: ${items.length}`;
+ progressNote.textContent=unreadable?'Daļa saglabāto datu nav pieejama vai nav nolasāma. Nekas netiek dzēsts.':'Progress glabājas tikai šajā pārlūkā. Koplietotā datorā tas var attiekties uz citu lietotāju. Procenti rāda izpildi, nevis zināšanu vērtējumu.';
+ progressContinue.replaceChildren();if(active.length){const a=element('a','progress-action','Turpināt iesākto: '+active[0].d.title+' →');a.href=safeUrl(active[0].d.url);progressContinue.append(a);}
+ const rows=items.map(({d,p})=>{
+  const row=element('div','progress-row');const top=element('div','progress-top');const title=element('div','progress-name',d.grade+'. klase · '+d.title);top.append(title);
+  const invalid=p.unavailable||p.invalid;const pct=invalid?null:Math.round(p.n/d.total*100);const text=invalid?'Nav datu':pct+'%';top.append(element('strong','progress-percent',text));row.append(top);
+  if(!invalid){const bar=element('progress','progress-track');bar.max=d.total;bar.value=p.n;bar.setAttribute('aria-label',d.title+' — izpilde');row.append(bar);}
+  const bottom=element('div','progress-bottom');const unit=d.kind==='sections'||d.kind==='communication'?'sadaļas':'uzdevumi';
+  const label=invalid?'Progress nav pieejams':`${p.n}/${d.total} ${unit} · ${p.finished?'Pabeigti':p.n===d.total?'Jāpabeidz pašvērtējums':p.started?'Iesākts':'Nav sākts'}`;
+  bottom.append(element('span','',label));const a=element('a','',invalid?'Atvērt':p.finished?'Pārskatīt':p.started?'Turpināt':'Sākt');a.href=safeUrl(d.url);bottom.append(a);row.append(bottom);return row;
+ });progressRows.replaceChildren(...rows);
+}
+window.addEventListener('pageshow',refreshProgress);window.addEventListener('storage',refreshProgress);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshProgress()});
+refreshProgress();
+
+async function load(){try{const res=await fetch('./materials.json',{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);const list=validate(await res.json());render(list);progressCatalogue=list;refreshProgress();status.hidden=true;}catch(e){status.textContent='Pašlaik neizdevās ielādēt jaunāko materiālu katalogu. Redzami pieci sākotnējie materiāli. Pamēģini pārlādēt lapu.';status.hidden=false;console.warn('Materiālu katalogs:',e);}}
 load();
 })();
 </script>
