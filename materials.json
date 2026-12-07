@@ -25,7 +25,20 @@
     "url": "./7-klase/varddarinasana/",
     "button": "Atvērt materiālu"
   },
-  {
+    {
+    "id": "7-valoda-un-mes",
+    "grade": 7,
+    "subject": "Latviešu valoda",
+    "topic": "Valoda un mēs",
+    "type": "Interaktīvs mācību modulis",
+    "title": "Valoda un mēs",
+    "description": "Sagatavojies pārbaudes darbam! Interaktīvi uzdevumi sešās tēmās ar atgādnēm, atbilžu pārbaudi un noslēguma pašvērtējumu.",
+    "tag": "6 tēmas · 32 interaktīvi uzdevumi",
+    "keywords": "valodas stili internacionālismi jaunvārdi okazionālismi vārddarināšana emocionālā nokrāsa frazeoloģismi pareizrakstība",
+    "url": "./7-klase/valoda-un-mes/valoda_un_mes_7kl.html",
+    "button": "Atvērt materiālu"
+  },
+    {
     "id": "9-prezentacijas",
     "grade": 9,
     "subject": "Literatūra",
