@@ -69,8 +69,17 @@ const q=document.getElementById('search'),container=document.getElementById('car
 let grade='',subject='',topic='',type='',cards=[...container.querySelectorAll('.card')],haystacks=[];
 const normalize=s=>String(s).toLocaleLowerCase('lv').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const total=n=>n+' '+(n===1?'materiāls':'materiāli');
-function indexCards(){haystacks=cards.map(c=>normalize(c.dataset.search+' '+c.dataset.topic+' '+c.dataset.type+' '+c.querySelector('h3').textContent+' '+c.querySelector('p').textContent));document.querySelectorAll('[data-grade-count]').forEach(el=>{const g=el.dataset.gradeCount;el.textContent=total(cards.filter(c=>!g||c.dataset.grade===g).length)});}
-function baseMatch(c){return (!grade||c.dataset.grade===grade)&&(!subject||c.dataset.subject===subject);}
+function indexCards(){
+  haystacks=cards.map(c=>normalize(c.dataset.search+' '+c.dataset.topic+' '+c.dataset.type+' '+c.querySelector('h3').textContent+' '+c.querySelector('p').textContent));
+  document.querySelectorAll('[data-grade-count]').forEach(el=>{
+    const g=el.dataset.gradeCount;
+    el.textContent=total(cards.filter(c=>!g||c.dataset.grade.split(',').includes(g)).length);
+  });
+}
+
+function baseMatch(c){
+  return (!grade||c.dataset.grade.split(',').includes(grade))&&(!subject||c.dataset.subject.split(',').includes(subject));
+}
 function optionsFor(select,values,selected,label){const unique=[...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'lv'));const value=unique.includes(selected)?selected:'';const options=['',...unique].map(v=>{const o=element('option','',v||label);o.value=v;return o;});select.replaceChildren(...options);select.value=value;select.disabled=!unique.length;return value;}
 function syncDetails(){const base=cards.filter(baseMatch);topic=optionsFor(topicSelect,base.map(c=>c.dataset.topic),topic,'Visas tēmas');type=optionsFor(typeSelect,base.filter(c=>!topic||c.dataset.topic===topic).map(c=>c.dataset.type),type,'Visi materiālu veidi');}
 function filter(){const term=normalize(q.value),words=term?term.split(/\s+/):[];let n=0;cards.forEach((c,i)=>{const visible=baseMatch(c)&&(!topic||c.dataset.topic===topic)&&(!type||c.dataset.type===type)&&words.every(w=>haystacks[i].includes(w));c.hidden=!visible;if(visible)n++});count.textContent=total(n);empty.hidden=n!==0;reset.hidden=!(grade||subject||topic||type||q.value);grades.querySelectorAll('button[data-grade]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.grade===grade)));subjects.querySelectorAll('button[data-subject]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.subject===subject)));}
@@ -78,10 +87,35 @@ function element(tag,cls,text){const e=document.createElement(tag);if(cls)e.clas
 function subjectKey(s){return {'Latviešu valoda':'lv','Literatūra':'lit','Vācu valoda':'de'}[s]||'other:'+s;}
 function safeUrl(s){if(typeof s!=='string'||!s.trim())throw Error('Missing URL');const url=new URL(s,document.baseURI),base=new URL('./',document.baseURI);if(url.origin!==base.origin||!url.pathname.startsWith(base.pathname)||!/^https?:$/.test(url.protocol))throw Error('Invalid URL');return s;}
 function validate(list){if(!Array.isArray(list))throw Error('Invalid catalogue');const ids=new Set();for(const m of list){if(!m||typeof m!=='object'||!Number.isInteger(m.grade)||m.grade<1||m.grade>12)throw Error('Invalid grade');for(const k of ['id','subject','topic','type','title','description','tag','keywords','url','button'])if(typeof m[k]!=='string'||!m[k].trim())throw Error('Missing '+k);if(ids.has(m.id))throw Error('Duplicate id');ids.add(m.id);safeUrl(m.url);}return list;}
-function makeCard(m){const c=element('article','card');c.dataset.grade=String(m.grade);c.dataset.subject=subjectKey(m.subject);c.dataset.topic=m.topic;c.dataset.type=m.type;c.dataset.search=[m.grade+' klase',m.subject,m.topic,m.type,m.title,m.description,m.tag,m.keywords].join(' ');const a=element('a','',m.button+' ');a.href=safeUrl(m.url);const arrow=element('span','','→');arrow.setAttribute('aria-hidden','true');a.append(arrow);c.append(element('div','meta',m.subject+' · '+m.grade+'. klase'),element('h3','',m.title),element('p','',m.description),element('span','tag',m.tag),a);return c;}
+function makeCard(m){
+  const c=element('article','card');
+  const grades=m.grades || [m.grade];
+  const subjects=m.subjects || [m.subject];
+
+  c.dataset.grade=grades.join(',');
+  c.dataset.subject=subjects.map(subjectKey).join(',');
+  c.dataset.topic=m.topic;
+  c.dataset.type=m.type;
+  c.dataset.search=[grades.map(g=>g+' klase').join(' '),subjects.join(' '),m.topic,m.type,m.title,m.description,m.tag,m.keywords].join(' ');
+
+  const a=element('a','',m.button+' ');
+  a.href=safeUrl(m.url);
+  const arrow=element('span','','→');
+  arrow.setAttribute('aria-hidden','true');
+  a.append(arrow);
+
+  c.append(
+    element('div','meta',subjects.join(' / ')+' · '+grades.join('., ')+'. klase'),
+    element('h3','',m.title),
+    element('p','',m.description),
+    element('span','tag',m.tag),
+    a
+  );
+  return c;
+}
 function makeGrade(g){const b=element('button','grade-button');b.type='button';b.dataset.grade=g;b.append(element('strong',g?'':'all',g?g+'. klase':'Visas klases'));const small=element('small');small.dataset.gradeCount=g;b.append(small);return b;}
 function makeSubject(s){const b=element('button','subject-button',s||'Visi priekšmeti');b.type='button';b.dataset.subject=s?subjectKey(s):'';return b;}
-function render(list){const allGrades=[...new Set([7,8,9,...list.map(m=>m.grade)])].sort((a,b)=>a-b).map(String);const allSubjects=[...new Set(['Latviešu valoda','Literatūra',...list.map(m=>m.subject)])];const newCards=list.map(makeCard);const gb=['',...allGrades].map(makeGrade),sb=['',...allSubjects].map(makeSubject);if(!allSubjects.includes('Vācu valoda')){const b=element('button','subject-button','Vācu valoda ');b.type='button';b.disabled=true;b.append(element('small','','· vēl nav materiālu'));sb.push(b);}const exams=list.filter(m=>m.type==='Eksāmens');const links=exams.map(m=>{const a=element('a','',m.title+' →');a.href=safeUrl(m.url);return a;});container.replaceChildren(...newCards);grades.replaceChildren(...gb);subjects.replaceChildren(...sb);quick.replaceChildren(...links);quick.hidden=!links.length;cards=newCards;if(!allGrades.includes(grade))grade='';if(!allSubjects.map(subjectKey).includes(subject))subject='';indexCards();syncDetails();filter();}
+function render(list){const allGrades=[...new Set([7,8,9,...list.flatMap(m=>m.grades || [m.grade])])].sort((a,b)=>a-b).map(String);const allSubjects=[...new Set(['Latviešu valoda','Literatūra',...list.flatMap(m=>m.subjects || [m.subject])])];const newCards=list.map(makeCard);const gb=['',...allGrades].map(makeGrade),sb=['',...allSubjects].map(makeSubject);if(!allSubjects.includes('Vācu valoda')){const b=element('button','subject-button','Vācu valoda ');b.type='button';b.disabled=true;b.append(element('small','','· vēl nav materiālu'));sb.push(b);}const exams=list.filter(m=>m.type==='Eksāmens');const links=exams.map(m=>{const a=element('a','',m.title+' →');a.href=safeUrl(m.url);return a;});container.replaceChildren(...newCards);grades.replaceChildren(...gb);subjects.replaceChildren(...sb);quick.replaceChildren(...links);quick.hidden=!links.length;cards=newCards;if(!allGrades.includes(grade))grade='';if(!allSubjects.map(subjectKey).includes(subject))subject='';indexCards();syncDetails();filter();}
 grades.addEventListener('click',e=>{const b=e.target.closest('button[data-grade]');if(b){grade=b.dataset.grade;syncDetails();filter();}});subjects.addEventListener('click',e=>{const b=e.target.closest('button[data-subject]');if(b){subject=b.dataset.subject;syncDetails();filter();}});topicSelect.addEventListener('change',()=>{topic=topicSelect.value;syncDetails();filter()});typeSelect.addEventListener('change',()=>{type=typeSelect.value;filter()});q.addEventListener('input',filter);reset.addEventListener('click',()=>{grade='';subject='';topic='';type='';q.value='';syncDetails();filter();q.focus()});indexCards();syncDetails();filter();
 // Read-only compatibility layer: existing lesson storage remains authoritative.
 const progressDefs=[
