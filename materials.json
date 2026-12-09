@@ -91,5 +91,18 @@
     "keywords": "sintakse teikuma gramatiskais centrs teikuma priekšmets izteicējs ietvertais teikuma priekšmets galvenais loceklis teikuma palīglocekļi sintakses izaicinājums",
     "url": "./8-klase/sintakse/",
     "button": "Atvērt materiālu"
+  },
+  {
+    "id": "7-vacu-valodas-zibkartites",
+    "grade": 7,
+    "subject": "Vācu valoda",
+    "topic": "Vārdu krājums",
+    "type": "Interaktīvs mācību modulis",
+    "title": "Vācu valodas zibkartītes",
+    "description": "Atkārto vācu valodas A1 līmeņa vārdu krājumu ar 150 interaktīvām kartītēm 10 tēmās. Klausies izrunu un atkārto vārdus, kas vēl jāmācās.",
+    "tag": "A1 · 150 kartītes · 10 tēmas",
+    "keywords": "vācu valoda A1 vārdu krājums zibkartītes izruna",
+    "url": "./7-klase/vacu-valodas-zibkartites/",
+    "button": "Atvērt kartītes"
   }
 ]
