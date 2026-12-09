@@ -41,8 +41,10 @@
     {
     "id": "9-prezentacijas",
     "grade": 9,
-    "subject": "Literatūra",
-    "topic": "Mīti un folklora",
+"grades": [7, 8, 9],
+"subject": "Literatūra",
+"subjects": ["Latviešu valoda", "Literatūra"],
+    "topic": "Dažādas mācību tēmas",
     "type": "Prezentācijas",
     "title": "Mācību prezentācijas",
     "description": "Stundās izmantotās prezentācijas mācību vielas atkārtošanai un pārbaudes darbu sagatavošanai.",
