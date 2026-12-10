@@ -45,7 +45,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 .field input,.field select{width:100%;min-height:45px;border:1px solid #bdcadb;border-radius:9px;background:#fff;padding:10px 12px;font:inherit;color:var(--ink)}
 .field input:focus-visible,.field select:focus-visible{outline:3px solid #acc9ef;outline-offset:1px}
 .empty{border:1px dashed var(--line);border-radius:15px;padding:30px;text-align:center;color:var(--muted);background:var(--paper)}
-.card[hidden],.empty[hidden]{display:none!important}
+[hidden]{display:none!important}
 @media(max-width:760px){.filters{grid-template-columns:1fr}}
 </style>
 </head>
@@ -63,17 +63,12 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
       <label for="grade">Klase</label>
       <select id="grade">
         <option value="">Visas klases</option>
-        <option value="7">7. klase</option>
-        <option value="8">8. klase</option>
-        <option value="9">9. klase</option>
       </select>
     </div>
     <div class="field">
       <label for="subject">Priekšmets</label>
       <select id="subject">
         <option value="">Visi priekšmeti</option>
-        <option value="latviesu-valoda">Latviešu valoda</option>
-        <option value="literatura">Literatūra</option>
       </select>
     </div>
     <div class="field">
@@ -82,80 +77,10 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
     </div>
   </section>
   <section aria-labelledby="topic-heading">
-    <div class="section-label"><h2 id="topic-heading">Pieejamās prezentācijas</h2><span class="count" id="count" aria-live="polite">5 prezentācijas</span></div>
-    <div class="cards" id="cards">
-      <article class="card" data-grade="8" data-subject="latviesu-valoda" data-search="teikuma palīglocekļi sintakse gramatiskais centrs teikuma priekšmets izteicējs galvenais loceklis apzīmētājs papildinātājs apstākļi pielikums dubultloceklis">
-        <div class="meta">Latviešu valoda · 8. klase</div>
-        <h3>Teikuma palīglocekļi</h3>
-        <p>Atkārto gramatisko centru un iemācies noteikt palīglocekļus: uzdod jautājumu un atrodi vārdu, kuru palīgloceklis paskaidro.</p>
-        <div class="tags"><span class="tag">14 slaidi</span><span class="tag">PDF</span><span class="tag">Sintakse</span></div>
-        <div class="actions">
-          <a class="button" href="./Teikuma_paliglocekli_8_klase.pdf" target="_blank" rel="noopener">Atvērt prezentāciju ↗</a>
-          <a class="secondary" href="./Teikuma_paliglocekli_8_klase.pdf" download>Lejupielādēt PDF</a>
-        </div>
-      </article>
-      <article class="card" data-grade="9" data-subject="literatura" data-search="mīti un mitoloģija kā radās pasaule un cilvēks pasaules radīšana kosmogoniskie antropogoniskie mīti">
-        <div class="meta">Literatūra · 9. klase</div>
-        <h3>Mīti un mitoloģija</h3>
-        <p>Kā radās pasaule un cilvēks? Iepazīsti pasaules radīšanas mītus dažādās kultūrās, salīdzini to kopīgos motīvus un atkārto svarīgākos jēdzienus.</p>
-        <div class="tags"><span class="tag">16 slaidi</span><span class="tag">PDF</span><span class="tag">Pasaules radīšanas mīti</span></div>
-        <div class="actions">
-          <a class="button" href="./Miti_un_mitologija_9_klase.pdf" target="_blank" rel="noopener">Atvērt prezentāciju ↗</a>
-          <a class="secondary" href="./Miti_un_mitologija_9_klase.pdf" download>Lejupielādēt PDF</a>
-        </div>
-      </article>
-      <article class="card" data-grade="9" data-subject="literatura" data-search="latviešu mitoloģija folklora pasaules radīšana pasaules radīšanas teikas dziesmu folklora vēstītājfolklora sīkā folklora buramvārdi kosmiskais koks pasaules koks igdrasils">
-        <div class="meta">Literatūra · 9. klase</div>
-        <h3>Latviešu mitoloģija un folklora</h3>
-        <p>Atkārto folkloras veidus, pasaules radīšanas teikas un kosmiskā koka simboliku. Salīdzini latviešu pasaules koku ar skandināvu Igdrasilu.</p>
-        <div class="tags"><span class="tag">21 slaids</span><span class="tag">PDF</span><span class="tag">Folklora un mitoloģija</span></div>
-        <div class="actions">
-          <a class="button" href="./Latviesu_mitologija_un_folklora_9_klase_labota.pdf" target="_blank" rel="noopener">Atvērt prezentāciju ↗</a>
-          <a class="secondary" href="./Latviesu_mitologija_un_folklora_9_klase_labota.pdf" download>Lejupielādēt PDF</a>
-        </div>
-      </article>
-          <article class="card" data-grade="9" data-subject="literatura" data-search="latviešu dievības mitoloģija folklora projekts tautasdziesmas radošais darbs">
-        <div class="meta">Literatūra · 9. klase</div>
-        <h3>Ja latviešu dievības dzīvotu šodien</h3>
-        <p>Individuāls projekts: izpēti tautasdziesmas, radi dievības mūsdienu identitāti, pamato savas izvēles un aizstāvi savu darbu.</p>
-        <div class="tags">
-          <span class="tag">11 slaidi</span>
-          <span class="tag">PDF</span>
-          <span class="tag">Projekta darbs</span>
-        </div>
-        <div class="actions">
-          <a class="button" href="./Latviesu_dievibas_projekta_prezentacija.pdf" target="_blank" rel="noopener">Atvērt prezentāciju ↗</a>
-          <a class="secondary" href="./Latviesu_dievibas_projekta_prezentacija.pdf" download>Lejupielādēt PDF</a>
-        </div>
-            </article>
-      <article class="card" data-grade="9" data-subject="latviesu-valoda" data-search="publiskā runa mērķis uzbūve auditorija ievads argumenti nobeigums runas veidi">
-        <div class="meta">Latviešu valoda · 9. klase</div>
-        <h3>Publiskā runa — mērķis, uzbūve, auditorija</h3>
-        <p>Iepazīsti publiskās runas veidus, mērķus un uzbūvi. Mācies piesaistīt klausītāju uzmanību, pielāgot runu auditorijai un veidot veiksmīgu ievadu.</p>
-        <div class="tags">
-          <span class="tag">12 slaidi</span>
-          <span class="tag">PDF</span>
-          <span class="tag">Teorija un praktiskie uzdevumi</span>
-        </div>
-        <div class="actions">
-          <a class="button" href="./Publiska_runa_8_stunda.pptx.pdf" target="_blank" rel="noopener">Atvērt prezentāciju ↗</a>
-          <a class="secondary" href="./Publiska_runa_8_stunda.pptx.pdf" download>Lejupielādēt PDF</a>
-        </div>
-      </article>
-          <article class="card" data-grade="7,8,9" data-subject="literatura" data-search="literatūras veidi žanri epika lirika dramaturģija drāma liroepika proza dzeja novele romāns stāsts balāde eposs epifānija miniatūra">
-        <div class="meta">Literatūra · 7.–9. klase</div>
-        <h3>Literatūras veidi un žanri</h3>
-        <p>Iepazīsti literatūras veidus un žanrus, to raksturīgās pazīmes un literāro darbu piemērus. Mācies atšķirt, salīdzināt un pamatot. Pārbaudi savas zināšanas!</p>
-        <div class="tags">
-          <span class="tag">30 slaidi</span>
-          <span class="tag">PDF</span>
-          <span class="tag">Literatūras teorija</span>
-        </div>
-        <div class="actions">
-          <a class="button" href="./Literaturas_veidi_un_zanri.pdf" target="_blank" rel="noopener">Atvērt prezentāciju ↗</a>
-          <a class="secondary" href="./Literaturas_veidi_un_zanri.pdf" download>Lejupielādēt PDF</a>
-        </div>
-      </article></div>
+    <div class="section-label"><h2 id="topic-heading">Pieejamās prezentācijas</h2><span class="count" id="count" aria-live="polite"></span></div>
+    <div class="cards" id="cards"></div>
+    <p id="catalog-status" class="empty" role="status" hidden>Notiek prezentāciju ielāde…</p>
+    <noscript><p class="note">Lai skatītu prezentāciju sarakstu, pārlūkā jāiespējo JavaScript.</p></noscript>
     <p id="empty" class="empty" hidden>Šādai atlasei prezentāciju pagaidām nav. Pamēģini izvēlēties citu klasi, priekšmetu vai meklēšanas vārdu.</p>
   </section>
   <p class="note">Ja prezentācija pārlūkā neatveras, izmanto saiti „Lejupielādēt PDF”. Šo bibliotēku papildināsim ar citiem mācību materiāliem.</p>
@@ -166,26 +91,94 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
   const grade = document.getElementById('grade');
   const subject = document.getElementById('subject');
   const search = document.getElementById('search');
-  const cards = [...document.querySelectorAll('#cards .card')];
+  const container = document.getElementById('cards');
   const count = document.getElementById('count');
   const empty = document.getElementById('empty');
-  function update() {
-    const text = search.value.trim().toLocaleLowerCase('lv');
-    let shown = 0;
-    for (const card of cards) {
-      const matchGrade = !grade.value || card.dataset.grade.split(',').includes(grade.value);
-      const matchSubject = !subject.value || card.dataset.subject === subject.value;
-      const content = (card.dataset.search + ' ' + card.innerText).toLocaleLowerCase('lv');
-      const matchText = !text || content.includes(text);
-      card.hidden = !(matchGrade && matchSubject && matchText);
-      if (!card.hidden) shown++;
-    }
-    count.textContent = shown === 1 ? '1 prezentācija' : `${shown} prezentācijas`;
-    empty.hidden = shown !== 0;
+  const status = document.getElementById('catalog-status');
+  const catalogUrl = new URL('../materials.json', document.baseURI);
+  const catalogBase = new URL('./', catalogUrl);
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
   }
-  [grade, subject].forEach(el => el.addEventListener('change', update));
-  search.addEventListener('input', update);
-  update();
+
+  function makeCard(material, url) {
+    const grades = material.grades || [material.grade];
+    const gradeLabel = grades.length > 1 && grades.every((g, i) => g === grades[0] + i)
+      ? grades[0] + '.–' + grades[grades.length - 1]
+      : grades.join('., ');
+    const subjects = material.subjects || [material.subject];
+    const card = element('article', 'card');
+    const tags = element('div', 'tags');
+    tags.append(...[material.tag, 'PDF', material.topic].map(tag => element('span', 'tag', tag)));
+
+    const actions = element('div', 'actions');
+    const open = element('a', 'button', 'Atvērt prezentāciju ↗');
+    open.href = url.href;
+    open.target = '_blank';
+    open.rel = 'noopener';
+    const download = element('a', 'secondary', 'Lejupielādēt PDF');
+    download.href = url.href;
+    download.download = '';
+    actions.append(open, download);
+
+    card.append(element('div', 'meta', subjects.join(' / ') + ' · ' + gradeLabel + '. klase'),
+      element('h3', '', material.title), element('p', '', material.description), tags, actions);
+    return {
+      card,
+      grades: grades.map(String),
+      subjects,
+      content: [material.keywords, ...Array.from(card.children, node => node.textContent)].join(' ').toLocaleLowerCase('lv')
+    };
+  }
+
+  async function load() {
+    status.hidden = false;
+    try {
+      const response = await fetch(catalogUrl, {cache: 'no-cache'});
+      if (!response.ok) throw Error('HTTP ' + response.status);
+      const catalog = await response.json();
+      const cards = [];
+      for (const material of catalog) {
+        if (material.type !== 'Prezentācijas') continue;
+        const url = new URL(material.url, catalogUrl);
+        if (url.origin !== catalogBase.origin || !url.pathname.startsWith(catalogBase.pathname)
+          || !/\.pdf$/i.test(url.pathname)) continue;
+        cards.push(makeCard(material, url));
+      }
+      const gradeOptions = [...new Set(cards.flatMap(p => p.grades))].sort((a, b) => a - b);
+      const subjectOptions = [...new Set(cards.flatMap(p => p.subjects))].sort((a, b) => a.localeCompare(b, 'lv'));
+      grade.append(...gradeOptions.map(g => new Option(g + '. klase', g)));
+      subject.append(...subjectOptions.map(s => new Option(s, s)));
+      container.replaceChildren(...cards.map(({card}) => card));
+
+      function update() {
+        const text = search.value.trim().toLocaleLowerCase('lv');
+        let shown = 0;
+        for (const presentation of cards) {
+          const matchGrade = !grade.value || presentation.grades.includes(grade.value);
+          const matchSubject = !subject.value || presentation.subjects.includes(subject.value);
+          presentation.card.hidden = !(matchGrade && matchSubject && presentation.content.includes(text));
+          if (!presentation.card.hidden) shown++;
+        }
+        count.textContent = shown === 1 ? '1 prezentācija' : `${shown} prezentācijas`;
+        empty.hidden = shown !== 0;
+      }
+
+      [grade, subject].forEach(el => el.addEventListener('change', update));
+      search.addEventListener('input', update);
+      status.hidden = true;
+      update();
+    } catch (error) {
+      status.textContent = 'Prezentācijas neizdevās ielādēt. Pamēģini pārlādēt lapu.';
+      console.warn('Prezentāciju katalogs:', error);
+    }
+  }
+
+  load();
 })();
 </script>
 </body>

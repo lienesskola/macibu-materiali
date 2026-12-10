@@ -48,8 +48,8 @@
     "type": "Prezentācijas",
     "title": "Mācību prezentācijas",
     "description": "Stundās izmantotās prezentācijas mācību vielas atkārtošanai un pārbaudes darbu sagatavošanai.",
-    "tag": "6 prezentācijas",
-    "keywords": "mīti mitoloģija folklora latviešu dievības publiskā runa auditorija sintakse teikuma palīglocekļi literatūras veidi žanri epika lirika dramaturģija liroepika",
+    "tag": "PDF prezentācijas",
+    "keywords": "mācību prezentācijas",
     "url": "./prezentacijas/",
     "button": "Atvērt prezentācijas"
   },
@@ -104,5 +104,88 @@
     "keywords": "vācu valoda A1 vārdu krājums zibkartītes izruna",
     "url": "./7-klase/vacu-valodas-zibkartites/",
     "button": "Atvērt kartītes"
+  },
+  {
+    "id": "prezentacija-teikuma-paliglocekli-8-klase",
+    "grade": 8,
+    "subject": "Latviešu valoda",
+    "topic": "Sintakse",
+    "type": "Prezentācijas",
+    "title": "Teikuma palīglocekļi",
+    "description": "Atkārto gramatisko centru un iemācies noteikt palīglocekļus: uzdod jautājumu un atrodi vārdu, kuru palīgloceklis paskaidro.",
+    "tag": "14 slaidi",
+    "keywords": "teikuma palīglocekļi sintakse gramatiskais centrs teikuma priekšmets izteicējs galvenais loceklis apzīmētājs papildinātājs apstākļi pielikums dubultloceklis",
+    "url": "./prezentacijas/Teikuma_paliglocekli_8_klase.pdf",
+    "button": "Atvērt PDF"
+  },
+  {
+    "id": "prezentacija-miti-un-mitologija-9-klase",
+    "grade": 9,
+    "subject": "Literatūra",
+    "topic": "Pasaules radīšanas mīti",
+    "type": "Prezentācijas",
+    "title": "Mīti un mitoloģija",
+    "description": "Kā radās pasaule un cilvēks? Iepazīsti pasaules radīšanas mītus dažādās kultūrās, salīdzini to kopīgos motīvus un atkārto svarīgākos jēdzienus.",
+    "tag": "16 slaidi",
+    "keywords": "mīti un mitoloģija kā radās pasaule un cilvēks pasaules radīšana kosmogoniskie antropogoniskie mīti",
+    "url": "./prezentacijas/Miti_un_mitologija_9_klase.pdf",
+    "button": "Atvērt PDF"
+  },
+  {
+    "id": "prezentacija-latviesu-mitologija-un-folklora-9-klase-labota",
+    "grade": 9,
+    "subject": "Literatūra",
+    "topic": "Folklora un mitoloģija",
+    "type": "Prezentācijas",
+    "title": "Latviešu mitoloģija un folklora",
+    "description": "Atkārto folkloras veidus, pasaules radīšanas teikas un kosmiskā koka simboliku. Salīdzini latviešu pasaules koku ar skandināvu Igdrasilu.",
+    "tag": "21 slaids",
+    "keywords": "latviešu mitoloģija folklora pasaules radīšana pasaules radīšanas teikas dziesmu folklora vēstītājfolklora sīkā folklora buramvārdi kosmiskais koks pasaules koks igdrasils",
+    "url": "./prezentacijas/Latviesu_mitologija_un_folklora_9_klase_labota.pdf",
+    "button": "Atvērt PDF"
+  },
+  {
+    "id": "prezentacija-latviesu-dievibas-projekta-prezentacija",
+    "grade": 9,
+    "subject": "Literatūra",
+    "topic": "Projekta darbs",
+    "type": "Prezentācijas",
+    "title": "Ja latviešu dievības dzīvotu šodien",
+    "description": "Individuāls projekts: izpēti tautasdziesmas, radi dievības mūsdienu identitāti, pamato savas izvēles un aizstāvi savu darbu.",
+    "tag": "11 slaidi",
+    "keywords": "latviešu dievības mitoloģija folklora projekts tautasdziesmas radošais darbs",
+    "url": "./prezentacijas/Latviesu_dievibas_projekta_prezentacija.pdf",
+    "button": "Atvērt PDF"
+  },
+  {
+    "id": "prezentacija-publiska-runa-8-stunda",
+    "grade": 9,
+    "subject": "Latviešu valoda",
+    "topic": "Teorija un praktiskie uzdevumi",
+    "type": "Prezentācijas",
+    "title": "Publiskā runa — mērķis, uzbūve, auditorija",
+    "description": "Iepazīsti publiskās runas veidus, mērķus un uzbūvi. Mācies piesaistīt klausītāju uzmanību, pielāgot runu auditorijai un veidot veiksmīgu ievadu.",
+    "tag": "12 slaidi",
+    "keywords": "publiskā runa mērķis uzbūve auditorija ievads argumenti nobeigums runas veidi",
+    "url": "./prezentacijas/Publiska_runa_8_stunda.pptx.pdf",
+    "button": "Atvērt PDF"
+  },
+  {
+    "id": "prezentacija-literaturas-veidi-un-zanri",
+    "grade": 7,
+    "grades": [
+      7,
+      8,
+      9
+    ],
+    "subject": "Literatūra",
+    "topic": "Literatūras teorija",
+    "type": "Prezentācijas",
+    "title": "Literatūras veidi un žanri",
+    "description": "Iepazīsti literatūras veidus un žanrus, to raksturīgās pazīmes un literāro darbu piemērus. Mācies atšķirt, salīdzināt un pamatot. Pārbaudi savas zināšanas!",
+    "tag": "30 slaidi",
+    "keywords": "literatūras veidi žanri epika lirika dramaturģija drāma liroepika proza dzeja novele romāns stāsts balāde eposs epifānija miniatūra",
+    "url": "./prezentacijas/Literaturas_veidi_un_zanri.pdf",
+    "button": "Atvērt PDF"
   }
 ]
