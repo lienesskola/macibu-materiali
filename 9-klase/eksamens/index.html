@@ -6,8 +6,9 @@
   <meta name="theme-color" content="#f7f8fb">
   <meta name="description" content="Interaktīvi vingrinājumi 9. klases latviešu valodas eksāmena pirmajai daļai.">
   <title>9. klases eksāmens | Lienes digitālā mācību bibliotēka</title>
-  <style>
-    :root{color-scheme:light;--bg:#f7f8fb;--paper:#fff;--ink:#182235;--muted:#5e6a7e;--line:#dee4ed;--accent:#244d86;--accentlight:#edf3fa}
+  <link rel="stylesheet" href="../../shared/library-colors.css">
+<style>
+    :root{color-scheme:light;--bg:#f7f8fb;--paper:#fff;--ink:#182235;--muted:#5e6a7e;--line:#dee4ed;--accent:var(--library-button, #24523b);--accentlight:#edf3fa}
     *{box-sizing:border-box}
     body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
     a{color:inherit}
@@ -32,7 +33,7 @@
     .card p{color:var(--muted);margin:0;flex:1}
     .tag{display:inline-block;align-self:flex-start;border:1px solid var(--line);border-radius:100px;padding:3px 9px;color:var(--muted);font-size:.79rem}
     .button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9px;padding:11px 14px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;align-self:flex-start;min-height:44px}
-    .button:hover,.button:focus-visible{background:#173d6d}
+    .button:hover,.button:focus-visible{background:var(--library-button-hover, #193e2c)}
     .note{margin-top:28px;padding:16px 18px;border-left:3px solid #89a8cb;background:var(--accentlight);color:#354a66;font-size:.92rem;border-radius:0 8px 8px 0}
     footer{border-top:1px solid var(--line);padding:21px 0 36px;color:var(--muted);font-size:.85rem}
     @media(max-width:520px){.wrap{width:min(950px,calc(100% - 28px))}.top{padding:18px 0 29px}.back{margin-bottom:20px}.brand{gap:10px;align-items:flex-start}.brand img{width:88px}.card{min-height:0}.section-label{align-items:center}}
